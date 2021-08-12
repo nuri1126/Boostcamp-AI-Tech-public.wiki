@@ -5,7 +5,7 @@
     * Overview
         * [DL Basic Overview](https://github.com/nuri1126/Boostcamp-AI-Tech-public/wiki/DL-Basic-Overview)
     * DL Basic
-        * Historical Review
+        * [Historical Review](https://github.com/nuri1126/Boostcamp-AI-Tech-public/wiki/Historical-Review)
         * MLP (Multi-Layer Perceptron)
         * MLP Assignment
     * Optimization
