@@ -3,7 +3,7 @@
 * [U] AI Math
 * [U] DL Basic
     * Overview
-        * DL Basic Overview
+        * [DL Basic Overview](https://github.com/nuri1126/Boostcamp-AI-Tech-public/wiki/DL-Basic-Overview)
     * DL Basic
         * Historical Review
         * MLP (Multi-Layer Perceptron)
