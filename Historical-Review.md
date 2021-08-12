@@ -26,7 +26,7 @@
 ## Data
 
 ### Data depend on the type of the problem to solve
-![Image2](https://github.com/nuri1126/Boostcamp-AI-Tech-public)
+![Image2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%2012.50.06%20AM.png)
 
 
 
