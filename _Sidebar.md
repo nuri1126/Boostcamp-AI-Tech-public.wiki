@@ -5,19 +5,19 @@
     * Overview
         * DL Basic Overview
     * DL Basic
-        Historical Review
-        MLP (Multi-Layer Perceptron)
-        MLP Assignment
+        * Historical Review
+        * MLP (Multi-Layer Perceptron)
+        * MLP Assignment
     * Optimization
-        Optimization
-        Optimization Assignment
+        * Optimization
+        * Optimization Assignment
     * CNN (Convolutional Neural Network)
-        What is CNN?
-        Modern CNN - Importance of 1x1 convolution
-        Computer Vision Applications
-        CNN Assignment
+        * What is CNN?
+        * Modern CNN - Importance of 1x1 convolution
+        * Computer Vision Applications
+        * CNN Assignment
     * RNN (Recurrent Neural Network)
-        Sequential Models - RNN
-        LSTM Assignment
-        Sequential Models - Transformer
-        Multi-headed Attention Assignment
+        * Sequential Models - RNN
+        * LSTM Assignment
+        * Sequential Models - Transformer
+        * Multi-headed Attention Assignment
