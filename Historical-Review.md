@@ -21,7 +21,7 @@
     * regression에서의 제곱 최소화, 분류문제에서의 cross entrophy
 * The **algorithm** to adjust the parameters to minimize the loss
     * Adam optimizer, R Adam, etc
-> These helps to understand researches better 
+> These helps understanding researches better 
 
 ## Data
 
