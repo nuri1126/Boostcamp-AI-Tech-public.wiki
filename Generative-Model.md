@@ -1,0 +1,67 @@
+# Generative Model Part 1
+
+* 생성 모델의 가장 큰 예 : Gan
+
+## What does it mean to learn a **generative model**?
+
+## Learning a Generative Model
+* Suppose we are given images of dogs
+* We want to learn a probability distribution p(x) such that
+    * Generation: If we sample X_new ~ p(x), X_new should look like a dog(sampling)
+    Implicit model (단순한 generation)
+    강아지와 같은 이미지를 만들어 낼 수 있음
+    * Density estimation: p(x) should be high if x looks like a god, and low otherwise(anomaly detection)
+    Also known as **explicit** models. (입력이 주어졌을때 확률 값을 얻어 낼 수 있는 모델)
+    어떤 이미지가 들어왔을 때 확률값이 어떤 이미지 같은지 분류하는 것
+    * Unsupervised representation learning: We should be able to learn what these images have in common, e.g., ears, tail, etc(feature learning)
+    공통 특징 추출
+    * Then how can we represent p(x)?
+
+## Basic Discrete Distributions 0,1,2 같이 정해진 값이 final set 인 경우
+
+* Bernoulli distribution (0, 1) 동전의 앞 뒤 처럼
+* Categorical distribution 주사위
+
+## Example 
+* Modeling RGB == 256 * 256 * 256
+* Binary pixel image == 2^n
+
+Structure Through Independence
+What if X1, …, Xn are independent, then
+
+p(x1, …, xn) = p(x1)p(x2)⋯p(xn)
+How many possible states? 2^n-1 
+
+How many parameters to specify p(x1, ... xn) ? n
+
+--> 말도 안됨
+
+## Conditional Idependence
+* Three Important rules
+    * Chain rule: 파라미터들이 독립적이던 않던 상관 없음 어떠한 가정 없음
+    p(x1, …, xn) = p(x1)p(x2 |x1)p(x3 |x1, x2)⋯p(xn |x1, ⋯, xn−1)
+    * Bayes' rule:
+    p(x| y) = p(x, y)/p(y) = p(y|x)p(x)/p(y)
+    * Conditional independence: 가정 z 가 주어졌을때에 x,y는 독립적이다.
+    If x ⊥ y |z then p(x|y,z) = p(x|z)
+    
+    위의 Chain rule에서는 아무것도 달라진게 없으니 파라미터 숫자는 변하지 않음 2^n-1
+
+    * Now, suppose Xi+1 ⊥ X1, …, Xi−1 |X (Markov assumption),then (뒤에 픽셀은 앞에만 independent 한다고 할 때)
+    p(x1, …, xn) = p(x1)p(x2 | x1)p(x3 |x2)⋯p(xn |xn−1)
+    * How many parameters? 2n - 1 앞에 식으로 계산하면 이렇게 나옴
+
+    * Hence, by leveraging the Markov assumption, we get exponential reduction on the number of parameters.
+    * Auto-regressive models leverage this Conditional Independence.
+
+
+## Auto-regressive Model
+[image1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.24.44%20PM.png)
+
+## NADE: Neural Autoregressive Density Estimator
+[image2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.25.19%20PM.png)
+[mage3)(https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.25.24%20PM.png)
+
+## Pixel RNN
+[image4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.25.30%20PM.png)
+[image5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.28.59%20PM.png)
