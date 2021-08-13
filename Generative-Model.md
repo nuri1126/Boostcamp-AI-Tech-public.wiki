@@ -86,8 +86,10 @@ chain rule을 이용한 모델, variable 순서에 따라 값이 또 달라짐.
 
 ![image2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.47%20PM.png)
 
+* 궁극적으로는  VD, PD 사이의 KL variable을 줄이는게 목적인데 불가능하니 ELBO를 키워서 얻어내는 방법(같은 효과를 냄)
 ![image3](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.53%20PM.png)
 
+*ELBO는 
 ![image4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.59%20PM.png)
 
 ![image5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.56.06%20PM.png)
