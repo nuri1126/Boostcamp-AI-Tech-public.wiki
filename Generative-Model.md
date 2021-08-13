@@ -57,6 +57,7 @@ How many parameters to specify p(x1, ... xn) ? n
 
 ## Auto-regressive Model
 ![image1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.24.44%20PM.png)
+chain rule을 이용한 모델, variable 순서에 따라 값이 또 달라짐.
 
 ## NADE: Neural Autoregressive Density Estimator
 ![image2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.25.19%20PM.png)
@@ -65,3 +66,23 @@ How many parameters to specify p(x1, ... xn) ? n
 ## Pixel RNN
 ![image4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.25.30%20PM.png)
 ![image5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.28.59%20PM.png)
+
+# Generative Models Part 2 (Pratical)
+
+# Latent Variable Models
+
+## Variational Autoencoder(reconstructing inputs)
+
+* Variational inference(VI)
+    * The goal of VI is to optimize the **variational distribution** that best matches the **posterior distribution**.
+    * Posterior distribution: pθ(z|x) (z==latent vector, observation이 주어졌을 때 내가 관심있어하는 random variable의 확률분포)
+    * Variational distribution: qϕ(z|x) (Posterior distribution을 찾는데에 목적이 있음, 위에가 얻기 힘들기 때문에 최적화 할 수 있는 값으로 근사한 것)
+* In particular, we want to find the variational distribution that minimizes the KL divergence between the true posterior.
+
+## Variational Auto-encoder
+![image](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.54.52%20PM.png)
+![image2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.47%20PM.png)
+![image3](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.53%20PM.png)
+![image4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.59%20PM.png)
+![image5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.56.06%20PM.png)
+![image6](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.56.14%20PM.png)
