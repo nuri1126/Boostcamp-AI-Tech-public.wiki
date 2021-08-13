@@ -1,5 +1,7 @@
 # Generative Model Part 1
 
+패턴 인식에서 분류에 쓰이는 모델은 크게 2가지이다. Generative model(생성 모델)과 discriminative model(판별 모델)이다. generative 모델은 sample data set을 생성하는 모델이다. 다시 말해서 학습하는 데이터의 분포를 학습하게 된다. 반면에 판별 모델은 샘플을 생성하지 못한다. 
+
 * 생성 모델의 가장 큰 예 : Gan
 
 ## What does it mean to learn a **generative model**?
@@ -80,6 +82,10 @@ chain rule을 이용한 모델, variable 순서에 따라 값이 또 달라짐.
 * In particular, we want to find the variational distribution that minimizes the KL divergence between the true posterior.
 
 ## Variational Auto-encoder
+
+복잡한 데이터 생성 모델을 설계하고 대규모 set에 적응 할 수 있게 해줌
+input data를 잠재변수 z로 encoding 한 후, 스스로 input을 복원해 내는 방법
+
 ![image](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.54.52%20PM.png)
 
 * Posterior distribution을 근사하는 Variational distribution을 찾는다.
@@ -105,10 +111,20 @@ chain rule을 이용한 모델, variable 순서에 따라 값이 또 달라짐.
 장점 : 샘플링만 가능해도 이걸 맞출 수 있다. 성능도 VAE보단 좋음
 
 ## GAN(Generative Adversarial Network)
-Two player game, 도둑이 위조지폐를 만들고 싶은데 그걸 잘 분별하는 경찰이 존재 그걸 바탕으로 도둑은 경찰을 속임 이것의 반복 --> 궁극적으로 generator의 성능을 높이는 것 --> implicit model
+Generator과 Discriminator가 서로 대립하여 서로의 성능을 점차 개선해 나가는 개념
+i.e. Two player game, 도둑이 위조지폐를 만들고 싶은데 그걸 잘 분별하는 경찰이 존재 그걸 바탕으로 도둑은 경찰을 속임 이것의 반복 --> 궁극적으로 generator의 성능을 높이는 것 --> implicit model
+
 ![image7](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.04%20PM.png)
 
 ## GAN vs. VAE
+* GAN
+enerator model의 목적 자체가 어떤 data의 분포를 학습하는 것이 아님
+진짜 같은 sample을 generate하는 것이 목적
+
+* VAE
+data의 분포를 학습하고 싶은데, 이 data가 다루기 힘들기 때문에 variational inference(변화 추론)하는 방법
+VAE는 data 분포가 잘 학습되기만 하면 sampling (=data generation)이 저절로 따라옴
+
 ![i13](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.09%20PM.png)
 
 ## GAN Objective
