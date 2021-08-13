@@ -88,49 +88,68 @@ chain rule을 이용한 모델, variable 순서에 따라 값이 또 달라짐.
 
 * 궁극적으로는  VD, PD 사이의 KL variable을 줄이는게 목적인데 불가능하니 ELBO를 키워서 얻어내는 방법(같은 효과를 냄)
 ![image3](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.53%20PM.png)
+* Reconstruction Term: 인코더를 통해서 입력을 보냈다가 다시 돌아오는 auto-encoder loss 를 줄이는 것
+* Prior Fitting Term: 잔뜩 있는 이미지들의 분포가 prior distribution의 분포와 비슷하게 만들어 주는 것
+* 따라서 Implicit한 Generative 모델이라고 할 수 있음 
 
-*ELBO는 
 ![image4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.59%20PM.png)
 
+* Explicit 한 모델 아님, 확률 모름
+
 ![image5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.56.06%20PM.png)
+* 이미지를 이렇게 만들어 냄
 
 ## Adversarial Auto-encoder
 ![image6](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.56.14%20PM.png)
+가우시안을 안쓰고 싶을 때에 gan을 사용해서 latent distribution 사이의 분포를 맞춰 줌. 
+장점 : 샘플링만 가능해도 이걸 맞출 수 있다. 성능도 VAE보단 좋음
 
 ## GAN(Generative Adversarial Network)
+Two player game, 도둑이 위조지폐를 만들고 싶은데 그걸 잘 분별하는 경찰이 존재 그걸 바탕으로 도둑은 경찰을 속임 이것의 반복 --> 궁극적으로 generator의 성능을 높이는 것 --> implicit model
 ![image7](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.04%20PM.png)
 
 ## GAN vs. VAE
 ![i13](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.09%20PM.png)
 
 ## GAN Objective
+제너레이터가 픽스가 되어있을 때에 얘를 갈라주는rp optimal discriminator.
 ![i12](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.15%20PM.png)
+
 ![i11](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.26%20PM.png)
+설명 모르겠다..
 
 ## DCGAN
+GAN을 이미지 도메인으로 한 것, 안에 여러가지 좋은 테크닉들이 있다. 
 ![i10](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.57%20PM.png)
 
 ## Info-GAN
+학습을 할 때에 z를 통해 이미지만 만드는게 아니라 클래스를 써서 특정 modal에 집중할 수 있도록
 ![i9](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.02%20PM.png)
 
 ## Text2Image
+문장이 주어지면 이미지를 만들어 내는 것, 네트워크가 엄청 복잡함
 ![i8](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.09%20PM.png)
 
 ## Puzzle-GAN
+이미지 안에 sub patch들이 들어가면 원래 이미지를 통해서 복원 하는 것
 ![i7](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.14%20PM.png)
 
 ## CycleGAN
+GAN를 활용해서 이미지 사이의 도메인을 바꾸는 것, 굉장히 중요하다. (i.e. 말 --> 얼룩말)
 ![i6](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.19%20PM.png)
 ![i5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.26%20PM.png)
 
 ## Star-GAN
+한국에서 나온 논문인데 이미지를 인풋에 따라서 원하는 이미지로 바꾸게 하는 것(controlling image)
 ![i4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.33%20PM.png)
 
 ## Progressive-GAN
+저차원부터 고해상도로 점차 학습해나가는 것
 ![i3](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.38%20PM.png)
 
 ## Progressive-GAN
 ![i12](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.44%20PM.png)
 
 ## and WAY MORE
+gan 논문이 엄청 많다, 빨리 발전하는 중
 ![i1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.50%20PM.png)
