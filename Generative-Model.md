@@ -81,8 +81,54 @@ chain rule을 이용한 모델, variable 순서에 따라 값이 또 달라짐.
 
 ## Variational Auto-encoder
 ![image](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.54.52%20PM.png)
+
+* Posterior distribution을 근사하는 Variational distribution을 찾는다.
+
 ![image2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.47%20PM.png)
+
 ![image3](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.53%20PM.png)
+
 ![image4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.55.59%20PM.png)
+
 ![image5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.56.06%20PM.png)
+
+## Adversarial Auto-encoder
 ![image6](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%202.56.14%20PM.png)
+
+## GAN(Generative Adversarial Network)
+![image7](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.04%20PM.png)
+
+## GAN vs. VAE
+![i13](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.09%20PM.png)
+
+## GAN Objective
+![i12](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.15%20PM.png)
+![i11](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.26%20PM.png)
+
+## DCGAN
+![i10](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.04.57%20PM.png)
+
+## Info-GAN
+![i9](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.02%20PM.png)
+
+## Text2Image
+![i8](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.09%20PM.png)
+
+## Puzzle-GAN
+![i7](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.14%20PM.png)
+
+## CycleGAN
+![i6](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.19%20PM.png)
+![i5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.26%20PM.png)
+
+## Star-GAN
+![i4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.33%20PM.png)
+
+## Progressive-GAN
+![i3](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.38%20PM.png)
+
+## Progressive-GAN
+![i12](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.44%20PM.png)
+
+## and WAY MORE
+![i1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/main/notes/wiki/Screen%20Shot%202021-08-13%20at%203.05.50%20PM.png)
