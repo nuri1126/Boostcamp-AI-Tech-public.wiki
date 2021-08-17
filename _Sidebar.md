@@ -1,9 +1,11 @@
 * [Home](https://github.com/nuri1126/Boostcamp-AI-Tech-public/wiki)
 * [U] Python
+    * Overview
     * Fundamentals
     * Numpy
     * Pandas
 * [U] AI Math
+    * Overview
     * Vector
     * Matrix
     * Gradient Decent
