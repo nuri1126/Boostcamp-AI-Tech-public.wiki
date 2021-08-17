@@ -1,6 +1,18 @@
 * [Home](https://github.com/nuri1126/Boostcamp-AI-Tech-public/wiki)
 * [U] Python
+    * Fundamentals
+    * Numpy
+    * Pandas
 * [U] AI Math
+    * Vector
+    * Matrix
+    * Gradient Decent
+    * Understanding Deep Learning
+    * Probability 
+    * Statistics
+    * Baye's Statistics
+    * CNN
+    * RNN
 * [U] DL Basic
     * Overview
         * [DL Basic Overview](https://github.com/nuri1126/Boostcamp-AI-Tech-public/wiki/DL-Basic-Overview)
@@ -21,3 +33,4 @@
         * LSTM Assignment
         * Sequential Models - Transformer
         * Multi-headed Attention Assignment
+* [U] PyTorch
