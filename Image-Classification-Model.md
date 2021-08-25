@@ -17,9 +17,6 @@
 
 ## Design Model with PyTorch
 
-![i1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.24%20PM.png)
-
-![i]()
 ### PyTorch
 #### Open Source Machine Learning Framework
 - 장점 : 자유롭고 ,파이토닉하고 연구, 공부하기 좋은 프레임 워크이다. 파이 토닉하기 때문에 유연하고 다이나믹함, 제한이 많이 없음. 구성요소들을 이해하기 쉬움.
@@ -84,14 +81,19 @@
 - 형식이 자유롭다. 의미만 이해하면 다른 모델들을 연결, 업데이트 시키는 것이 쉽다. 
 
 ## Pretrained Model
+- 모델을 직접 설계하는 것 보다도 미리 만들어진 모델을 활용하는 것이 실용적일 수 있다.
 ### Computer Vision의 발전
 #### Computer Vision의 발전으로 현재 상당히 많은 일을 자동화 할 수 있습니다.
 ![i1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.24%20PM.png)
 ### ImageNet
 #### 획기적인 알고리즘 개발과, 검증을 위해 높은 품질의 데이터 셋은 필수적입니다.
+- ImageNet이 CV역사의 발전을 크게 도왔다. 대용량의 이미지로 만들어진 모델들을 검증할 수 있게 되었다.  
+
 ![i2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.32%20PM.png)
 ### Computer Vision의 발전
 #### ImageNet이 만들어 지고 나서...
+- 일반화된 데이터셋을 만들 수 있었고 그걸로 모델들이 계속 발전할 수 있었음.
+
 ![i3](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.39%20PM.png)
 ### Pretrained Model의 배경
 #### 모델 일반화를 위해 매번 수 많은 이미지를 학습시키는 것은 까다롭고 비효율적.
@@ -104,6 +106,7 @@
 #### 너무나도 손쉽게 모델 구조와 Pretrained Weight를 다운로드 할 수 있습니다.
 ![i6](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.01%20PM.png)
 ## Transfer Learning
+- pretrained 된 모델을 우리 문제로 가져와서 바라 보는 것(빌려 쓰는 것)
 ### CNN base 모델 구조 (simple)
 #### Input + CNN Backbone + Classifier → Output
 ![i7](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.07%20PM.png)
@@ -123,5 +126,11 @@ Ex) 강아지, 고양이, 사과, 휴대폰, 의자, 화분, 안경, 컵, etc.
 ### Case by Case
 #### Case 1. 문제를 해결하기 위한 학습 데이터가 충분하다.
 ![i](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.37%20PM.png)
+- CNN backbone: 이미지들의 피쳐 추출
+- Classifier: 추출된 피쳐 임배딩을 바탕으로 새로 클래스 정의하는 것
+- 데이터가 충분하고 유사도가 높으면 CNN backbone의 training은 굳이 안함. --> feature extraction
+- 데이터가 충분하고 유사도가 높으면 둘 다 training --> fine tuning
 #### Case 2. 학습 데이터가 충분하지 않은 경우..
 ![i](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.43%20PM.png)
+- 데이터가 충분하지 않더라도 유사도가 높으면 이미 트레인 된 모델로 classifier를 구현할 수 있다.
+- 데이터가 충분하지 않고 유사도가 낮으면 아무것도 못함.
