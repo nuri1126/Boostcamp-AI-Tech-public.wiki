@@ -36,3 +36,4 @@
         * Sequential Models - Transformer
         * Multi-headed Attention Assignment
 * [U] PyTorch
+* [P] Image Classification
