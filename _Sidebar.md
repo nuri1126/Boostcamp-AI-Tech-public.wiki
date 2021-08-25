@@ -37,3 +37,7 @@
         * Multi-headed Attention Assignment
 * [U] PyTorch
 * [P] Image Classification
+    * Overview
+    * P Stage Start!
+    * Data Feeding
+    * [Model](https://github.com/nuri1126/Boostcamp-AI-Tech-public/wiki/Image-Classification-Model)
