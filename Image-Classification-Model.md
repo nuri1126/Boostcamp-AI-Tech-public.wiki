@@ -6,14 +6,13 @@
 #### 이제, 데이터 셋으로 원하는 출력을 만들어 줄 모델을 구성할 차례입니다.
 
 ![image1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/0442236c7464d3f465f4c520c8bcdc00e6c4ff65/notes/wiki/Screen%20Shot%202021-08-25%20at%2012.42.58%20PM.png)
-- 이미지를 인풋으로 아웃풋으로 원하는 expression이 되는 근간
 
 ### Model
 #### What is a model?
 - In general, a model is an informative representation of an object, person or system.
 
 ![image2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/0442236c7464d3f465f4c520c8bcdc00e6c4ff65/notes/wiki/Screen%20Shot%202021-08-25%20at%2012.43.06%20PM.png)
-- 모델이란, 시스템의 모형을 디자인하는 것. 인풋을 넣었을 때에 원하는 형태의 카테고리 클래스가 나오게 하는 시스템.
+- 모델이란, 시스템의 모형을 디자인하는 것. 인풋을 넣었을 때에 원하는 형태의 아웃풋(카테고리 클래스)가 나오게 하는 시스템.
 
 ## Design Model with PyTorch
 
@@ -33,7 +32,7 @@
 
 ![img6](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/0442236c7464d3f465f4c520c8bcdc00e6c4ff65/notes/wiki/Screen%20Shot%202021-08-25%20at%2012.44.02%20PM.png)
 
-- 저장소 같은 개념으로 init에 모델들을 정의한다.
+- 저장소 같은 개념으로 init에 모듈을 사용해서 모델들을 정의한다.
 - 모델을 구성할 수 있는 모듈 모든 컨볼루션, 리니어 등 모든 레이어는 nn 모듈을 상속 받고 따름.
 
 ### modules
@@ -46,8 +45,9 @@
 - 이 모델(모듈)이 호출 되었을 때 실행 되는 함수
     - 딥러닝의 전파 방향대로 구현하는 것 
 ![img8](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/0442236c7464d3f465f4c520c8bcdc00e6c4ff65/notes/wiki/Screen%20Shot%202021-08-25%20at%2012.44.24%20PM.png)
-- 모델이 가진 연결점을 순방향으로 전파시키는 것
 - 모듈을 상속할 때에 필요한 함수
+- 모델이 가진 연결점을 순방향으로 전파시키는 것
+- 모델이 학습데이터를 입력받아서 forward propagation을 진행시키는 함수
 
 ### nn.Module Family
 #### nn.Module을 상속받은 모든 클래스의 공통된 특징
@@ -69,13 +69,14 @@
 - Parameter는 텐서를 베이스로 가지는 클래스라고 할 수 있다.
     - data
     - grad: 각각의 파라미터가 순전파를 거치며 로스가 가질 수 있는 미분값을 저장하는 것
-    - requires_grad: bool type, false일 때는 그라디언트 업데이트를 하지 않음, 학습이 되지 않게 만들 수 있음
+    - requires_grad: bool type, false일 때는 gradient update를 하지 않음, 학습이 되지 않게 만들 수 있음
 ![img11](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/0442236c7464d3f465f4c520c8bcdc00e6c4ff65/notes/wiki/Screen%20Shot%202021-08-25%20at%2012.44.44%20PM.png)
 
 ### Pytorch의 Pythonic
 #### Pythonic하다는 것의 장점
 
 - Python의 Dictionary
+
 ![img12](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/0442236c7464d3f465f4c520c8bcdc00e6c4ff65/notes/wiki/Screen%20Shot%202021-08-25%20at%2012.44.50%20PM.png)
 - 우리가 형식과 구조를 미리 알고 있다면 여러가지 응용이 가능할 뿐더러, 발생할 수 있는 에러들도 핸들링 할 수 있다!
 - 형식이 자유롭다. 의미만 이해하면 다른 모델들을 연결, 업데이트 시키는 것이 쉽다. 
@@ -98,6 +99,7 @@
 ### Pretrained Model의 배경
 #### 모델 일반화를 위해 매번 수 많은 이미지를 학습시키는 것은 까다롭고 비효율적.
 ![ㅑ4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/b6255894af9f5fd14a6a1c0a1c49d5a50959ffbc/notes/wiki/Screen%20Shot%202021-08-25%20at%202.53.44%20PM.png)
+
 내 목적에 맞게 다듬어서 사용
 ### 이미 공개되어 있는 수 많은 Pretrained Model
 #### 미리 학습된 좋은 성능이 검증되어 있는 모델을 사용하면 시간적으로 매우 효율적
@@ -129,7 +131,7 @@ Ex) 강아지, 고양이, 사과, 휴대폰, 의자, 화분, 안경, 컵, etc.
 - CNN backbone: 이미지들의 피쳐 추출
 - Classifier: 추출된 피쳐 임배딩을 바탕으로 새로 클래스 정의하는 것
 - 데이터가 충분하고 유사도가 높으면 CNN backbone의 training은 굳이 안함. --> feature extraction
-- 데이터가 충분하고 유사도가 높으면 둘 다 training --> fine tuning
+- 데이터가 충분하고 유사도가 높으면 둘 다 training --> fintuning
 #### Case 2. 학습 데이터가 충분하지 않은 경우..
 ![i](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.43%20PM.png)
 - 데이터가 충분하지 않더라도 유사도가 높으면 이미 트레인 된 모델로 classifier를 구현할 수 있다.
