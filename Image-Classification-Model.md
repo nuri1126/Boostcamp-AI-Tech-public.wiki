@@ -1,6 +1,8 @@
-# Model with PyTorch
+# Model
 
-## Overview
+## Model with PyTorch
+
+### Overview
 #### 이제, 데이터 셋으로 원하는 출력을 만들어 줄 모델을 구성할 차례입니다.
 
 ![image1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/0442236c7464d3f465f4c520c8bcdc00e6c4ff65/notes/wiki/Screen%20Shot%202021-08-25%20at%2012.42.58%20PM.png)
@@ -14,6 +16,10 @@
 - 모델이란, 시스템의 모형을 디자인하는 것. 인풋을 넣었을 때에 원하는 형태의 카테고리 클래스가 나오게 하는 시스템.
 
 ## Design Model with PyTorch
+
+![i1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.24%20PM.png)
+
+![i]()
 ### PyTorch
 #### Open Source Machine Learning Framework
 - 장점 : 자유롭고 ,파이토닉하고 연구, 공부하기 좋은 프레임 워크이다. 파이 토닉하기 때문에 유연하고 다이나믹함, 제한이 많이 없음. 구성요소들을 이해하기 쉬움.
@@ -76,3 +82,46 @@
 ![img12](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/0442236c7464d3f465f4c520c8bcdc00e6c4ff65/notes/wiki/Screen%20Shot%202021-08-25%20at%2012.44.50%20PM.png)
 - 우리가 형식과 구조를 미리 알고 있다면 여러가지 응용이 가능할 뿐더러, 발생할 수 있는 에러들도 핸들링 할 수 있다!
 - 형식이 자유롭다. 의미만 이해하면 다른 모델들을 연결, 업데이트 시키는 것이 쉽다. 
+
+## Pretrained Model
+### Computer Vision의 발전
+#### Computer Vision의 발전으로 현재 상당히 많은 일을 자동화 할 수 있습니다.
+![i1](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.24%20PM.png)
+### ImageNet
+#### 획기적인 알고리즘 개발과, 검증을 위해 높은 품질의 데이터 셋은 필수적입니다.
+![i2](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.32%20PM.png)
+### Computer Vision의 발전
+#### ImageNet이 만들어 지고 나서...
+![i3](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.39%20PM.png)
+### Pretrained Model의 배경
+#### 모델 일반화를 위해 매번 수 많은 이미지를 학습시키는 것은 까다롭고 비효율적.
+![ㅑ4](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/b6255894af9f5fd14a6a1c0a1c49d5a50959ffbc/notes/wiki/Screen%20Shot%202021-08-25%20at%202.53.44%20PM.png)
+내 목적에 맞게 다듬어서 사용
+### 이미 공개되어 있는 수 많은 Pretrained Model
+#### 미리 학습된 좋은 성능이 검증되어 있는 모델을 사용하면 시간적으로 매우 효율적
+![i5](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.32.53%20PM.png)
+### torchvision.models
+#### 너무나도 손쉽게 모델 구조와 Pretrained Weight를 다운로드 할 수 있습니다.
+![i6](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.01%20PM.png)
+## Transfer Learning
+### CNN base 모델 구조 (simple)
+#### Input + CNN Backbone + Classifier → Output
+![i7](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.07%20PM.png)
+### Code Check
+#### Torchvision model 구조
+![i](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.15%20PM.png)
+#### fc == fully connected layer == classifier
+### 내 데이터, 모델과의 유사성
+#### Ex) ImageNet Pretraining
+![i](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.24%20PM.png)
+#### 실생활에 존재하는 이미지를 1000개의 다른 Class로 구분하자
+Ex) 강아지, 고양이, 사과, 휴대폰, 의자, 화분, 안경, 컵, etc.
+### 내 데이터, 모델과의 유사성
+#### 내가 설정한 문제와 비교
+![i](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.32%20PM.png)
+#### Pretraining 할 때 설정했던 문제와 현재 문제와의 유사성을 고려
+### Case by Case
+#### Case 1. 문제를 해결하기 위한 학습 데이터가 충분하다.
+![i](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.37%20PM.png)
+#### Case 2. 학습 데이터가 충분하지 않은 경우..
+![i](https://github.com/nuri1126/Boostcamp-AI-Tech-public/blob/ffa32580d2d2f251173f55cb858e6c6b57e0d0da/notes/wiki/Screen%20Shot%202021-08-25%20at%202.33.43%20PM.png)
